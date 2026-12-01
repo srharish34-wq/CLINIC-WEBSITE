@@ -1,0 +1,30 @@
+/* Doctors page – extends style.css and uses banner styles from about.css */
+.ab-hero{position:relative;min-height:40vh;display:flex;align-items:center;background:var(--navy);color:var(--white);overflow:hidden}
+.ab-img{position:absolute;inset:0;background:url("../images/doctors-banner.jpg") center/cover,url("../images/about-banner-new.jpg") center/cover,radial-gradient(circle at 25% 30%,#16306d,var(--navy));animation:zoom 22s ease-in-out infinite alternate}
+.ab-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,31,75,.88) 0%,rgba(11,31,75,.55) 45%,rgba(11,31,75,.12) 100%)}
+.ab-hero .o1{right:10%;top:15%;width:260px;height:260px}
+.ab-in{position:relative;z-index:2;padding:3.5rem 0}
+.ab-in>*{animation:up .9s both}.ab-in>:nth-child(2){animation-delay:.15s}.ab-in>:nth-child(3){animation-delay:.3s}
+.crumbs{font-size:.9rem;margin-bottom:1rem;color:var(--gold)}.crumbs a:hover{text-decoration:underline}.crumbs span{color:var(--white)}
+.ab-hero h1::after{content:"";display:block;width:80px;height:4px;background:var(--gold);margin-top:1rem;animation:grow 1s .5s both}
+@keyframes grow{from{width:0}}
+.dd-btn.active-dd::after{width:100%}
+
+.jump{position:sticky;top:78px;z-index:40;background:var(--navy)}
+.jump-in{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;padding:.7rem 0}
+.jump a{color:var(--white);padding:.4rem 1.1rem;border-radius:99px;font-weight:600;font-size:.92rem;border:1px solid var(--g40);transition:.25s}
+.jump a:hover,.jump a.on{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+
+.dr{display:grid;grid-template-columns:380px 1fr;gap:4rem;align-items:center;padding:3rem 0;border-bottom:1px solid var(--n15)}
+.dr:last-child{border-bottom:0}
+.dr.rev{grid-template-columns:1fr 380px}.dr.rev .dr-ph{order:2}
+.dr .portrait{border-radius:var(--r);border:4px solid var(--gold);box-shadow:14px 14px 0 var(--g40)}
+.dr .portrait img{transition:transform .8s}.dr:hover .portrait img{transform:scale(1.05)}
+.role{color:var(--gold);font-weight:700;margin:0}
+.dr h2{margin:.2rem 0}.sub2{font-size:1.1rem;font-weight:500}
+.dr h3{margin:1.4rem 0 .5rem}
+.ticks2{list-style:none}.ticks2 li{padding-left:1.7rem;position:relative;margin:.35rem 0}.ticks2 li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+.dt{border-collapse:collapse;margin:1.4rem 0;width:100%;max-width:560px}
+.dt th,.dt td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--n15);font-size:.93rem;vertical-align:top}.dt th{width:120px}
+@media(max-width:1080px){.jump{top:70px}}
+@media(max-width:900px){.dr,.dr.rev{grid-template-columns:1fr;gap:2rem}.dr.rev .dr-ph{order:0}.dr .portrait{max-width:340px;margin:0 auto}}

@@ -1,0 +1,83 @@
+/* Shared styles for all 7 speciality pages – extends style.css (logo colours only) */
+.dd-btn.active-dd::after{width:100%}
+.dd-menu a.cur{background:var(--navy);color:var(--gold)}
+
+/* banner */
+.sp-hero{position:relative;min-height:56vh;display:flex;align-items:center;color:var(--white);background:var(--navy);overflow:hidden}
+.sp-hero::before{content:"";position:absolute;inset:0;background:var(--img) 70% 50%/cover,var(--img2) 70% 50%/cover,radial-gradient(circle at 25% 30%,#16306d,var(--navy));animation:zoom 22s ease-in-out infinite alternate}
+.sp-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,31,75,.88) 0%,rgba(11,31,75,.55) 45%,rgba(11,31,75,.12) 100%)}
+.sp-hero .o1{right:9%;top:14%;width:280px;height:280px}
+.sp-in{position:relative;z-index:2;padding:4rem 0}
+.sp-in>*{animation:up .9s both}.sp-in>:nth-child(2){animation-delay:.12s}.sp-in>:nth-child(3){animation-delay:.24s}.sp-in>:nth-child(4){animation-delay:.36s}
+.sp-in h1{font-size:clamp(2rem,4.6vw,3.3rem);max-width:18ch}
+.sp-in h1::after{content:"";display:block;width:80px;height:4px;background:var(--gold);margin-top:1rem;animation:grow 1s .5s both}
+@keyframes grow{from{width:0}}
+.crumbs{font-size:.9rem;margin-bottom:1rem;color:var(--gold)}.crumbs a:hover{text-decoration:underline}.crumbs span{color:var(--white)}
+
+/* on-page nav */
+.onpage{position:sticky;top:78px;z-index:40;background:var(--navy);border-bottom:2px solid var(--gold)}
+.onpage-in{display:flex;gap:.4rem;overflow-x:auto;scrollbar-width:none;padding:.6rem 0}
+.onpage-in::-webkit-scrollbar{display:none}
+.onpage a{flex:none;color:var(--white);padding:.4rem 1rem;border-radius:99px;font-weight:600;font-size:.9rem;border:1px solid transparent;transition:.25s}
+.onpage a:hover,.onpage a.on{background:var(--gold);color:var(--navy)}
+
+/* what we treat */
+.treat{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem 2rem}
+.treat li{padding:1rem 1.2rem 1rem 3rem;border:1.5px solid var(--g40);border-radius:var(--r);position:relative;transition:background .3s,color .3s,transform .3s}
+.treat li::before{content:"✓";position:absolute;left:1.1rem;top:1rem;width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:.8rem;font-weight:700}
+.treat li:hover{background:var(--gold);color:var(--navy);transform:translateX(6px)}
+
+/* when to see a doctor */
+.signs{list-style:none;display:grid;gap:.8rem}
+.signs li{background:var(--white);border-left:5px solid var(--gold);border-radius:0 var(--r) var(--r) 0;padding:1rem 1.3rem;font-weight:500;box-shadow:0 4px 14px var(--n15)}
+.warn{border-left:4px solid var(--gold);padding-left:.9rem;font-size:.93rem}
+
+/* doctors */
+.dcs{display:flex;gap:1.8rem;flex-wrap:wrap}
+.dc{width:300px;background:var(--cream);border:1px solid var(--n15);border-radius:var(--r);overflow:hidden;transition:transform .4s,box-shadow .4s}
+.dc:hover{transform:translateY(-8px);box-shadow:0 20px 40px var(--n15)}
+.dc .portrait img{transition:transform .8s}.dc:hover .portrait img{transform:scale(1.06)}
+.dc-b{padding:1.3rem}.dc-b .role{color:var(--gold);font-weight:700;margin:0}.dc-b h3{margin:.2rem 0 .3rem}.dc-b .btn{width:100%;text-align:center;margin-top:1rem}
+.dc-ph{border-top:4px solid var(--gold)}
+
+/* related */
+.rels{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.rel{display:block;padding:1.8rem;background:var(--white);border:1px solid var(--n15);border-top:4px solid var(--gold);border-radius:var(--r);transition:transform .4s,background .4s,color .4s}
+.rel span{font-size:.85rem;font-weight:600;color:var(--gold)}
+.rel h3{margin:.3rem 0 .5rem;font-size:1.3rem}.rel b{display:inline-block;margin-top:.8rem;border-bottom:2px solid var(--gold)}
+.rel:hover{transform:translateY(-6px);background:var(--navy);color:var(--white)}
+
+@media(max-width:1080px){.onpage{top:70px}}
+@media(max-width:900px){.treat,.rels{grid-template-columns:1fr}.dc{width:100%;max-width:340px}}
+
+/* quick facts strip */
+.facts{background:var(--gold);color:var(--navy)}
+.facts-in{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;text-align:center}
+.facts small{display:block;font-weight:600;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+.facts b{font:700 1.05rem Fraunces,serif}
+
+/* how we can help */
+.box .num{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--gold);font-weight:700;margin-bottom:.8rem}
+
+/* prepare */
+.prep{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.pp{background:var(--cream);border:1px solid var(--n15);border-top:4px solid var(--gold);border-radius:var(--r);padding:1.8rem;transition:transform .4s,box-shadow .4s}
+.pp:hover{transform:translateY(-6px);box-shadow:0 16px 32px var(--n15)}
+.pp h3{margin-bottom:.8rem;font-size:1.3rem}
+
+/* myths and facts */
+.mfs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.mf{background:var(--white);border:1px solid var(--n15);border-radius:var(--r);overflow:hidden;transition:transform .4s}
+.mf:hover{transform:translateY(-6px)}
+.mf p{margin:0;padding:1.1rem 1.3rem;max-width:none}
+.mf span{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.15rem .7rem;border-radius:99px;margin-bottom:.5rem}
+.mf .my{background:var(--cream);font-weight:600}.mf .my span{border:1.5px solid var(--navy)}
+.mf .fa{background:var(--navy);color:var(--white)}.mf .fa span{background:var(--gold);color:var(--navy)}
+.mf p span{display:block;width:max-content}
+
+/* visit us */
+#contact .map{min-height:320px}
+#contact .map iframe{min-height:320px}
+
+@media(max-width:900px){.facts-in{grid-template-columns:1fr 1fr}.prep,.mfs{grid-template-columns:1fr}}
+@media(max-width:560px){.facts-in{grid-template-columns:1fr}}
